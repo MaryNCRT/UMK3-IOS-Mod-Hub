@@ -48,14 +48,14 @@
       "folder": "Essentials",
       "name": "Essentials",
       "author": "MaryNCRT",
-      "version": "1.0",
-      "category": "audio",
-      "description": "The project's essentials: the music of Shao Kahn's end (\"No More\", with the arcade-style death of 0.5.0) and the VS screen's \"versus\".",
+      "version": "1.1",
+      "category": "mixed",
+      "description": "The project's essentials: the music of Shao Kahn's end (\"No More\", with the arcade-style death of 0.5.0), the VS screen's \"versus\", and Human Smoke's portrait for his own cell on the select screen (the HD pack's is used when it is on).",
       "thumbnail": "mods/essentials/cover.png",
-      "url": "https://github.com/MaryNCRT/UMK3-IOS-Mod-Hub/releases/download/essentials-v1.0/essentials-1.0.zip",
-      "size": 2276116,
-      "sha256": "01ad47519f5f0deddffb71b5db5cac4e515d7f90d9891b5fca678263540643e3",
-      "published": "2026-11-14",
+      "url": "https://github.com/MaryNCRT/UMK3-IOS-Mod-Hub/releases/download/essentials-v1.1/essentials-1.1.zip",
+      "size": 2278990,
+      "sha256": "e3f106b290ef7308f4bd03e3b3c989712d2d437dc117b0ffe7c1d798f2fdaa0a",
+      "published": "2026-12-03",
       "essential": true
     }
   ]
