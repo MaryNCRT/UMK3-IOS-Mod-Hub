@@ -48,14 +48,14 @@
       "folder": "Essentials",
       "name": "Essentials",
       "author": "MaryNCRT",
-      "version": "1.1",
+      "version": "1.2",
       "category": "mixed",
-      "description": "The project's essentials: the music of Shao Kahn's end (\"No More\", with the arcade-style death of 0.5.0), the VS screen's \"versus\", and Human Smoke's portrait for his own cell on the select screen (the HD pack's is used when it is on).",
+      "description": "The project's essentials: the project's logo, MORTAL KOMBAT 3 RECOMPILED, on the menus (FELOGO), the music of Shao Kahn's end (\"No More\", with the arcade-style death of 0.5.0), the VS screen's \"versus\", and Human Smoke's portrait for his own cell on the select screen (the HD pack's is used when it is on).",
       "thumbnail": "mods/essentials/cover.png",
-      "url": "https://github.com/MaryNCRT/UMK3-IOS-Mod-Hub/releases/download/essentials-v1.1/essentials-1.1.zip",
-      "size": 2278990,
-      "sha256": "e3f106b290ef7308f4bd03e3b3c989712d2d437dc117b0ffe7c1d798f2fdaa0a",
-      "published": "2026-12-03",
+      "url": "https://github.com/MaryNCRT/UMK3-IOS-Mod-Hub/releases/download/essentials-v1.2/essentials-1.2.zip",
+      "size": 2797521,
+      "sha256": "3f95244dbb3894d04c11f46d1854f57f4c744ebb68cae3df7730d93442979fb7",
+      "published": "2026-12-05",
       "essential": true
     }
   ]
