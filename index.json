@@ -48,14 +48,14 @@
       "folder": "Essentials",
       "name": "Essentials",
       "author": "MaryNCRT",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "category": "mixed",
       "description": "The project's essentials: the project's logo, MORTAL KOMBAT 3 RECOMPILED, on the menus (FELOGO), the music of Shao Kahn's end (\"No More\", with the arcade-style death of 0.5.0), the VS screen's \"versus\", Human Smoke's portrait for his own cell on the select screen (the HD pack's is used when it is on), and everything Noob Saibot's new content needs: his move, fatality and announcer sounds, his bio and ending texts, his colours 3 to 6, the Disabler's sprites, and his three MK Gold outfits (MK4, LIGHT BLACK, WHITE HOOD) for the SKIN box. Needs UMK3 PC 0.8.0 or newer.",
       "thumbnail": "mods/essentials/cover.png",
-      "url": "https://github.com/MaryNCRT/UMK3-IOS-Mod-Hub/releases/download/essentials-v1.3.1/essentials-1.3.1.zip",
-      "size": 5874129,
-      "sha256": "b5be87dfb992fec6337023d7982af521e8726970e17187c6c6262d8855b59983",
-      "published": "2026-12-12",
+      "url": "https://github.com/MaryNCRT/UMK3-IOS-Mod-Hub/releases/download/essentials-v1.3.2/essentials-1.3.2.zip",
+      "size": 5944667,
+      "sha256": "843280f3820a799f51c3eeb7624659dafbcc929070bb2ae912d5001411019b43",
+      "published": "2026-12-17",
       "essential": true
     }
   ]
